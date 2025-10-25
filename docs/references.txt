@@ -1,0 +1,4 @@
+References:
+1. Truong, Q., Nguyen, M., Dang, H., & Mei, B. (2020). Housing Price Prediction via Improved Machine Learning Techniques.
+2. Dataset: https://www.kaggle.com/ruiqurm/lianjia
+3. Libraries: XGBoost, Scikit-learn, Pandas, Matplotlib, Seaborn
